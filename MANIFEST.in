@@ -1,0 +1,5 @@
+include README.md README.en.md LICENSE CHANGELOG.md CONTRIBUTING.md
+include ci/github-actions.yml
+include docs/verification.md
+recursive-include docs/assets *.svg *.png
+recursive-include tests test_*.py

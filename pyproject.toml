@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "codex-astra-max"
+dynamic = ["version"]
+description = "An installable, reversible quality-first profile for local OpenAI Codex sessions"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{name = "Codex Astra Max contributors"}]
+keywords = ["openai-codex", "configuration", "multi-agent", "reasoning"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Environment :: Console",
+    "Operating System :: OS Independent",
+    "Topic :: Software Development",
+]
+dependencies = ["tomlkit>=0.13,<1"]
+
+[project.urls]
+Repository = "https://github.com/qgyyy666/codex-astra-max"
+Issues = "https://github.com/qgyyy666/codex-astra-max/issues"
+Releases = "https://github.com/qgyyy666/codex-astra-max/releases"
+
+[project.scripts]
+codex-astra-max = "codex_astra_max.cli:main"
+
+[tool.setuptools.dynamic]
+version = {attr = "codex_astra_max.__version__"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["codex_astra_max"]
+
+[tool.setuptools.package-data]
+codex_astra_max = ["data/*.toml", "data/*.md"]

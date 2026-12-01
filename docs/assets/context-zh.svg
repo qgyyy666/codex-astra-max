@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="492" viewBox="0 0 1120 492" role="img" aria-labelledby="title desc" xml:lang="zh-CN">
+  <title id="title">实测可用上下文增至 828,400 个 token</title>
+  <desc id="desc">应用配置前，客户端报告的可用窗口为 258,400 个 token，配置后为 828,400 个 token。一次真实请求输入 323,095 个 token，找回全部 3 个随机标记。条形和表示实际输入的虚线共用一条从零开始的线性刻度。</desc>
+  <defs>
+    <style>
+      text { font-family: Inter, "Segoe UI", "Noto Sans SC", "Noto Sans CJK SC", "PingFang SC", "Microsoft YaHei", Arial, sans-serif; }
+      .title { fill: #17392F; font-size: 49px; font-weight: 700; }
+      .summary { fill: #445D52; font-size: 25px; }
+      .tick { fill: #53685E; font-size: 24px; }
+      .label { fill: #395449; font-size: 24px; }
+      .value { fill: #17392F; font-size: 39px; font-weight: 700; }
+      .observation-label { fill: #6A4B33; font-size: 24px; }
+      .observation { fill: #332E23; font-size: 34px; font-weight: 700; }
+    </style>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="1119" height="491" rx="24" fill="#F8F7EE" stroke="#CED4C8"/>
+  <text class="title" x="56" y="72">实测可用上下文增至 828,400 个 token</text>
+  <text class="summary" x="57" y="113">条形表示客户端报告的可用 token 数，虚线标出一次真实请求的输入量。</text>
+
+  <!-- A common zero-based linear scale: 766 user units represent 828,400 tokens. -->
+  <g class="tick" text-anchor="middle">
+    <text x="286" y="163">0</text>
+    <text x="470.935" y="163">20万</text>
+    <text x="655.87" y="163">40万</text>
+    <text x="840.804" y="163">60万</text>
+    <text x="1025.739" y="163">80万</text>
+  </g>
+  <g fill="none">
+    <path d="M286 177V345" stroke="#94A699" stroke-width="1.5"/>
+    <path d="M470.935 177V345M655.87 177V345M840.804 177V345M1025.739 177V345" stroke="#CBD3C8" stroke-width="1.5" stroke-dasharray="3 5"/>
+  </g>
+  <text class="label" x="56" y="202">配置前</text>
+  <text class="value" x="55" y="242">258,400</text>
+  <text class="label" x="56" y="289">应用配置后</text>
+  <text class="value" x="55" y="329">828,400</text>
+
+  <rect x="286" y="210" width="766" height="30" rx="4" fill="#E1E6DB"/>
+  <rect x="286" y="210" width="238.936" height="30" rx="4" fill="#6A7E72"/>
+  <rect x="286" y="297" width="766" height="30" rx="4" fill="#176C55"/>
+
+  <!-- The dashed marker is the actual input length, 323,095 tokens. -->
+  <g transform="translate(584.758)">
+    <path d="M0 188V351" stroke="#F8F7EE" stroke-width="6"/>
+    <path d="M0 188V351" stroke="#A44928" stroke-width="2.8" stroke-dasharray="6 5"/>
+    <path d="m0 175 7 8-7 8-7-8Z" fill="#A44928"/>
+  </g>
+
+  <rect x="55" y="362" width="1010" height="106" rx="14" fill="#F1E8D8"/>
+  <path d="M559 384V446" stroke="#D6C7AE" stroke-width="1.5"/>
+  <path d="m82 391 6 7-6 7-6-7Z" fill="#A44928"/>
+  <text class="observation-label" x="102" y="405">一次真实请求</text>
+  <text class="observation" x="100" y="446">输入 323,095 个 token</text>
+  <text class="observation-label" x="592" y="405">检索结果</text>
+  <text class="observation" x="590" y="446">3 个随机标记全部找回</text>
+</svg>

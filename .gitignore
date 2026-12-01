@@ -1,0 +1,20 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.tox/
+.pytest_cache/
+build/
+dist/
+.coverage
+.DS_Store
+
+# Personal Codex state and credentials belong outside the source distribution.
+.codex/
+backups/
+sessions/
+.env
+.env.*
+auth.json
+*.sqlite*
+*.jsonl

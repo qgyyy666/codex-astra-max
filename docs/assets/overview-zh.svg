@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="492" viewBox="0 0 1120 492" role="img" aria-labelledby="title desc" xml:lang="zh-CN">
+  <title id="title">Astra Max 按需分工</title>
+  <desc id="desc">主智能体选择适合分工的问题，常规 Astra Max 子智能体可独立核查来源、复算结果、检验假设，最多同时运行 16 个。主智能体核对各项证据并形成结论。</desc>
+  <defs>
+    <linearGradient id="ink" x2="1" y2="0.65" gradientUnits="objectBoundingBox">
+      <stop stop-color="#173431"/>
+      <stop offset="0.62" stop-color="#152B2B"/>
+      <stop offset="1" stop-color="#10242B"/>
+    </linearGradient>
+    <style>
+      text { font-family: Inter, "Segoe UI", "Noto Sans SC", "Noto Sans CJK SC", "PingFang SC", "Microsoft YaHei", Arial, sans-serif; }
+      .title { fill: #FCF5E5; font-size: 52px; font-weight: 700; }
+      .summary { fill: #CADECF; font-size: 26px; }
+      .task { fill: #F4F4E8; font-size: 27px; font-weight: 600; }
+      .role { fill: #F4F2DE; font-size: 29px; font-weight: 700; }
+      .detail { fill: #C0D4CA; font-size: 24px; }
+    </style>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="1119" height="491" rx="24" fill="url(#ink)" stroke="#354E4C"/>
+  <text class="title" x="56" y="72">Astra Max 按需分工</text>
+  <text class="summary" x="57" y="114">主智能体和常规子智能体默认使用 Max 推理和标准速度。</text>
+  <path d="M56 141H1064" stroke="#3A5551"/>
+
+  <!-- One open task branches into independent work; all branches return to the primary agent. -->
+  <g fill="none" stroke="#88BDAB" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M208 274H386"/>
+    <path d="M270 274C289 274 303 260 303 242V233C303 214 316 201 335 201H386"/>
+    <path d="M270 274C289 274 303 288 303 306V315C303 334 316 347 335 347H386"/>
+    <path d="m377 195 9 6-9 6m0 61 9 6-9 6m0 61 9 6-9 6"/>
+    <path d="M728 201H782C801 201 814 214 814 233V242C814 260 828 274 847 274"/>
+    <path d="M728 347H782C801 347 814 334 814 315V306C814 288 828 274 847 274"/>
+    <path d="M728 274H898m-9-6 9 6-9 6"/>
+  </g>
+
+  <!-- The incoming task brief. -->
+  <g stroke-linejoin="round">
+    <path d="M135 214H195L213 232V314H135Z" fill="#203F3C" stroke="#608B7D" stroke-width="2"/>
+    <path d="M123 223H183L201 241V323H123Z" fill="#30544A" stroke="#8BAC98" stroke-width="2"/>
+    <path d="M110 232H171L190 251V333H110Z" fill="#ABDEBD" stroke="#CCEACF" stroke-width="2.5"/>
+    <path d="M171 233V251H189" fill="#83B99B" stroke="#4A7763" stroke-width="2"/>
+    <g stroke="#34584D" stroke-width="3.4" stroke-linecap="round">
+      <path d="M124 256H149"/>
+      <path d="M136 272H173m-37 14h29m-29 14h35"/>
+    </g>
+    <g fill="#34584D"><circle cx="125" cy="272" r="2.4"/><circle cx="125" cy="286" r="2.4"/><circle cx="125" cy="300" r="2.4"/></g>
+  </g>
+
+  <!-- Three examples of work that can be checked independently. -->
+  <g fill="#234541" stroke="#50766A" stroke-width="1.4">
+    <rect x="392" y="174" width="336" height="54" rx="12"/>
+    <rect x="392" y="247" width="336" height="54" rx="12"/>
+    <rect x="392" y="320" width="336" height="54" rx="12"/>
+  </g>
+  <g fill="none" stroke="#B4E5BD" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Source pages and lens. -->
+    <g transform="translate(417 185)">
+      <path d="M3 27V3h16l5 5v4M9 9h9m-9 6h5"/>
+      <circle cx="21" cy="20" r="6.4"/><path d="m26 25 5 5"/>
+    </g>
+    <!-- Calculator. -->
+    <g transform="translate(417 258)">
+      <rect x="4" y="1.5" width="24" height="29" rx="3.5"/>
+      <path d="M9 8h14M9 14h3m6 0h3m-12 5h3m6 0h3m-12 5h3m6 0h3"/>
+    </g>
+    <!-- A test flask. -->
+    <g transform="translate(417 331)">
+      <path d="M10 2h12m-9 0v9L4.5 24.7a3 3 0 0 0 2.6 4.6h18a3 3 0 0 0 2.6-4.6L19 11V2M9 20h14"/>
+      <circle cx="15" cy="24.5" r="1" fill="#B4E5BD" stroke="none"/>
+    </g>
+  </g>
+  <text class="task" x="468" y="210">核查来源</text>
+  <text class="task" x="468" y="283">独立复算</text>
+  <text class="task" x="468" y="356">检验假设</text>
+
+  <!-- The reviewed result and its verification mark. -->
+  <g stroke-linejoin="round">
+    <path d="M923 220H983L1001 238V320H923Z" fill="#26423B" stroke="#7C9C81" stroke-width="2"/>
+    <path d="M910 232H969L988 251V333H910Z" fill="#F1E6C1" stroke="#F6EBCF" stroke-width="2.5"/>
+    <path d="M969 233V251H987" fill="#D4C59C" stroke="#857B5B" stroke-width="2"/>
+    <path d="M925 256h25m-25 15h45m-45 13h33m-33 13h24" fill="none" stroke="#5C604C" stroke-width="3.4" stroke-linecap="round"/>
+    <circle cx="988" cy="315" r="23" fill="#F0AF70" stroke="#17332E" stroke-width="4"/>
+    <path d="m978 315 7 7 13-15" fill="none" stroke="#423629" stroke-width="3.4" stroke-linecap="round"/>
+  </g>
+
+  <g text-anchor="middle">
+    <text class="role" x="164" y="416">主智能体</text>
+    <text class="detail" x="164" y="453">选择适合分工的问题</text>
+    <text class="role" x="560" y="416">独立子任务</text>
+    <text class="detail" x="560" y="453">按需并行，最多 16 个子智能体</text>
+    <text class="role" x="954" y="416">主智能体复核</text>
+    <text class="detail" x="954" y="453">核对证据，整合结论</text>
+  </g>
+</svg>

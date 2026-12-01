@@ -1,0 +1,18 @@
+model = "gpt-6.2-astra"
+model_reasoning_effort = "max"
+plan_mode_reasoning_effort = "max"
+review_model = "gpt-6.2-astra"
+model_context_window = 872000
+service_tier = "default"
+model_reasoning_summary = "detailed"
+model_verbosity = "high"
+web_search = "live"
+
+[agents]
+enabled = true
+default_subagent_model = "gpt-6.2-astra"
+default_subagent_reasoning_effort = "max"
+max_concurrent_threads_per_session = 16
+
+[tools.web_search]
+context_size = "high"
