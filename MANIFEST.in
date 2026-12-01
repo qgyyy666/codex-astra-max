@@ -1,5 +1,6 @@
 include README.md README.en.md LICENSE CHANGELOG.md CONTRIBUTING.md
 include ci/github-actions.yml
+include src/codex_astra_max/data/profile.toml src/codex_astra_max/data/policy.md
 include docs/verification.md
 recursive-include docs/assets *.svg *.png
 recursive-include tests test_*.py

@@ -28,6 +28,9 @@ Releases = "https://github.com/qgyyy666/codex-astra-max/releases"
 [project.scripts]
 codex-astra-max = "codex_astra_max.cli:main"
 
+[tool.setuptools]
+include-package-data = false
+
 [tool.setuptools.dynamic]
 version = {attr = "codex_astra_max.__version__"}
 
